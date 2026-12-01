@@ -86,7 +86,7 @@ _styles: |
   </section>
 
   <section class="research-theme" aria-labelledby="self-similar-blow-up-in-nonlinear-waves">
-    <h2 id="self-similar-blow-up-in-nonlinear-waves">Self-similar blow-up in dispersive waves</h2>
+    <h2 id="self-similar-blow-up-in-nonlinear-waves">Self-similar blow-up and Langmuir collapse in dispersive waves</h2>
     <p>
       Nonlinear focusing can lead to finite-time blow-up, with self-similar or generalized self-similar profiles describing the emerging scales.
       In joint work on the two-dimensional Zakharov system, we prove asymptotic stability of a family of self-similar blow-up solutions under nonradial perturbations in the energy space
