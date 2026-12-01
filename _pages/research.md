@@ -91,11 +91,13 @@ _styles: |
       Nonlinear focusing can lead to finite-time blow-up, with self-similar or generalized self-similar profiles describing the emerging scales.
       In joint work on the two-dimensional Zakharov system, we prove asymptotic stability of a family of self-similar blow-up solutions under nonradial perturbations in the energy space
       <a class="research-cite" href="{{ '/publications/#ghoul2026zakharov' | relative_url }}" title="Ghoul, Liu and Masmoudi: Asymptotic stability of self-similar blow-up for the two-dimensional Zakharov system">[GLM26]</a>.
+      I also prove finite-time blow-up in both time directions for sufficiently regular radial negative-energy solutions of the Zakharov system in two and three dimensions
+      <a class="research-cite" href="{{ '/publications/#liu2026zakharovblowup' | relative_url }}" title="Liu: Finite-time blow-up for radial negative-energy solutions of the Zakharov system in two and three dimensions">[Liu26b]</a>.
       My work examines generalized self-similar blow-up in wave equations with derivative nonlinearities
       <a class="research-cite" href="{{ '/publications/#ghoul2025spatial' | relative_url }}" title="Ghoul, Liu and Masmoudi: Blow-up of the one-dimensional wave equation with quadratic spatial derivative nonlinearity">[GLM25]</a>
       <a class="research-cite" href="{{ '/publications/#liu2025time' | relative_url }}" title="Liu and Raees: Stable self-similar blow-up in nonlinear wave equations with quadratic time-derivative nonlinearities">[LR25]</a>,
       and the role of symmetry in nonlinear stability
-      <a class="research-cite" href="{{ '/publications/#liu2026superconformal' | relative_url }}" title="Liu: A note on the stability of self-similar blow-up solutions for superconformal semilinear wave equations">[Liu26]</a>.
+      <a class="research-cite" href="{{ '/publications/#liu2026superconformal' | relative_url }}" title="Liu: A note on the stability of self-similar blow-up solutions for superconformal semilinear wave equations">[Liu26a]</a>.
     </p>
   </section>
 
