@@ -58,6 +58,13 @@ _styles: |
     <div class="talks-list">
       <article class="talk-entry">
         <div class="talk-header">
+          <h3 class="talk-title">Stable Langmuir Collapse in the Two-Dimensional Zakharov System</h3>
+          <time class="talk-date" datetime="2026-11-29">29 Nov 2026</time>
+        </div>
+        <p class="talk-venue">SUSTech Global Forum for Young Mathematicians, Southern University of Science and Technology</p>
+      </article>
+      <article class="talk-entry">
+        <div class="talk-header">
           <h3 class="talk-title">Blow-up of the one-dimensional wave equation with quadratic spatial derivative nonlinearity</h3>
           <time class="talk-date" datetime="2026-03">Mar 2026</time>
         </div>
